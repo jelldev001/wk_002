@@ -1,0 +1,159 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Noto Serif Lao", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* ================= NAV ================= */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-image: linear-gradient(to right, #9ab2d6, #80a5dc, #6597e2, #4689e7, #127aeb);
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+nav .logo{
+    display:flex ;
+    gap: 2rem;
+    align-items: center;
+    img{
+        object-fit:cover ;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+}
+nav a {
+    text-decoration: none;
+    color: white;
+     padding: 6px;
+     transition: ease-outs 1.5s;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+   
+}
+nav ul :hover {
+    background-color: #127aeb;
+    border-radius: 5px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    margin-top: 70px; /* เผื่อ nav fixed */
+    overflow: hidden;
+}
+
+.bg-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.content {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    background: rgba(0,0,0,0.4);
+}
+
+.content h1 {
+    font-size: 48px;
+    color: #daec11;
+    margin-bottom: 10px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+.content p {
+    font-size: 2/px;
+    color: #feffff;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 
+            0 0 5px #4e33e9,
+            0 0 10px #3911e8,
+            0 0 20px #1629d3;
+    }
+    to {
+        text-shadow: 
+            0 0 10px #4689e7,
+            0 0 20px #4689e7,
+            0 0 40px #4689e7;
+    }
+}
+/* ================= FOOTER ================= */
+
+footer {
+    background: #000;
+    color: white;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;   /* เรียงบนลงล่าง */
+    justify-content: center;  /* จัดกึ่งกลางแนวตั้ง (ถ้ามีความสูง) */
+    align-items: center;      /* จัดกึ่งกลางแนวนอน */
+    text-align: center;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;            /* สำคัญ */
+    justify-content: center;  /* จัดเมนูให้อยู่กลาง */
+    gap: 20px;
+    padding: 0;
+    margin-top: 20px;
+}
+
+footer ul li a {
+    color: white;
+    text-decoration: none;
+
+}
+footer .info{
+    display: flex;
+    gap: 3rem;
+}
+
+.card-1 {
+    width: 290px;
+    padding: 20px;
+    margin: 3px;
+    border-radius: 12px;
+    background-color: #1e1e1e;
+    line-height: 1.8;       /* เว้นระยะบรรทัด */
+    letter-spacing: 0.5px;  /* ระยะตัวอักษร */
+    text-align: left;       /* ชิดซ้าย อ่านง่ายสุด */
+    font-size: 16px;        /* ขนาดตัวหนังสือ */
+}
+.card-1 .left_rigt {
+    display: flex  ;
+    gap: 10px;
+} 
